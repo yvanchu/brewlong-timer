@@ -1,0 +1,62 @@
+{
+  "teas": [
+    {
+      "name": "Banana Cream/Red Oolong Milk Tea [300ml]",
+      "types": {
+        "ice_milk": {
+          "grams": 10,
+          "stages": [
+            {
+              "time": 180,
+              "volume": 200
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Red",
+      "types": {
+        "hot": {
+          "grams": 10,
+          "stages": [
+            {
+              "time": 50,
+              "volume": 200
+            },
+            {
+              "time": 50,
+              "volume": 200
+            },
+            {
+              "time": 50,
+              "volume": 200
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Jasmine",
+      "types": {
+        "hot": {
+          "grams": 10,
+          "stages": [
+            {
+              "time": 50,
+              "volume": 200
+            },
+            {
+              "time": 20,
+              "volume": 200
+            },
+            {
+              "time": 40,
+              "volume": 200
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

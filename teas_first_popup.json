@@ -1,0 +1,85 @@
+{
+  "teas": [
+    {
+      "name": "Banana Cream/Sun Moon Lake Milk Tea [300ml]",
+      "types": {
+        "ice_milk": {
+          "grams": 15,
+          "stages": [
+            {
+              "time": 180,
+              "volume": 300
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lavender Grape/Green [350ml]",
+      "types": {
+        "ice": {
+          "grams": 12.25,
+          "stages": [
+            {
+              "time": 180,
+              "volume": 350
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Red",
+      "types": {
+        "hot": {
+          "grams": 6,
+          "stages": [
+            {
+              "time": 50,
+              "volume": 120
+            },
+            {
+              "time": 50,
+              "volume": 120
+            },
+            {
+              "time": 50,
+              "volume": 120
+            }
+          ]
+        },
+        "ice": {
+          "grams": 6,
+          "stages": [
+            {
+              "time": 120,
+              "volume": 240
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Green",
+      "types": {
+        "hot": {
+          "grams": 6,
+          "stages": [
+            {
+              "time": 60,
+              "volume": 120
+            },
+            {
+              "time": 30,
+              "volume": 120
+            },
+            {
+              "time": 30,
+              "volume": 120
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
