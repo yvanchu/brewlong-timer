@@ -65,6 +65,28 @@
           ]
         }
       }
+    },
+    {
+      "name": "Jasmine",
+      "types": {
+        "hot": {
+          "grams": 10,
+          "stages": [
+            {
+              "time": 50,
+              "volume": 200
+            },
+            {
+              "time": 20,
+              "volume": 200
+            },
+            {
+              "time": 40,
+              "volume": 200
+            }
+          ]
+        }
+      }
     }
   ]
 }
